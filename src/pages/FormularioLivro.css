@@ -1,0 +1,47 @@
+.pagina-formulario h1 {
+    color: #174c35;
+}
+
+.pagina-formulario > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.formulario-livro {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 750px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.formulario-livro textarea {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+}
+
+.formulario-livro textarea:focus {
+    border-color: #26734d;
+}
+
+.botoes-formulario {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.mensagem-erro {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.mensagem-sucesso {
+    color: #26734d;
+    font-weight: 600;
+}

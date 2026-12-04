@@ -1,0 +1,32 @@
+.menu-lateral {
+    width: 220px;
+    min-height: calc(100vh - 70px);
+    background-color: #174c35;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-lateral h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.menu-lateral a,
+.menu-lateral button {
+    text-decoration: none;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.menu-lateral a:hover,
+.menu-lateral button:hover {
+    background-color: #26734d;
+}

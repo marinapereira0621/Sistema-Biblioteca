@@ -1,0 +1,37 @@
+.pagina-detalhes h1 {
+    color: #174c35;
+}
+
+.cartao-detalhes {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 650px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.livro-icone {
+    font-size: 55px;
+    text-align: center;
+}
+
+.cartao-detalhes h2 {
+    text-align: center;
+    color: #26734d;
+    margin-bottom: 25px;
+}
+
+.informacoes-livro p {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+    line-height: 1.5;
+}
+
+.botoes-detalhes {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}

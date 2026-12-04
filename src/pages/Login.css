@@ -1,0 +1,43 @@
+.tela-login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #174c35, #72a98b);
+    padding: 20px;
+}
+
+.caixa-login {
+    background-color: white;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px #00000025;
+}
+
+.caixa-login h1 {
+    color: #174c35;
+    text-align: center;
+    font-size: 26px;
+}
+
+.caixa-login > p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.icone-login {
+    font-size: 45px;
+    text-align: center;
+}
+
+.caixa-login .botao {
+    width: 100%;
+}
+
+.mensagem-erro {
+    color: #dc3545 !important;
+    font-size: 14px;
+}
