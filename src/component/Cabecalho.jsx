@@ -1,5 +1,4 @@
 import './Cabecalho.css'
-
 function Cabecalho() {
     return (
         <header className="cabecalho">
@@ -8,5 +7,4 @@ function Cabecalho() {
         </header>
     )
 }
-
 export default Cabecalho

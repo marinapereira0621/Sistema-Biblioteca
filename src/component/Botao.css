@@ -7,30 +7,24 @@
     font-weight: 600;
     transition: 0.3s;
 }
-
 .verde {
     background-color: #26734d;
     color: white;
 }
-
 .verde:hover {
     background-color: #195b3b;
 }
-
 .vermelho {
     background-color: #dc3545;
     color: white;
 }
-
 .vermelho:hover {
     background-color: #b52a37;
 }
-
 .cinza {
     background-color: #e5e7eb;
     color: #333;
 }
-
 .cinza:hover {
     background-color: #d1d5db;
 }

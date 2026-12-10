@@ -1,15 +1,12 @@
 import Cabecalho from './Cabecalho'
 import MenuLateral from './MenuLateral'
 import './PaginaLayout.css'
-
 function PaginaLayout({ children }) {
     return (
         <div>
             <Cabecalho />
-
             <div className="estrutura">
                 <MenuLateral />
-
                 <main className="conteudo">
                     {children}
                 </main>
@@ -17,5 +14,4 @@ function PaginaLayout({ children }) {
         </div>
     )
 }
-
 export default PaginaLayout

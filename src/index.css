@@ -1,24 +1,19 @@
 * {
     box-sizing: border-box;
 }
-
 body {
     margin: 0;
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f7f5;
 }
-
 button {
     cursor: pointer;
 }
-
 @media (max-width: 700px) {
-
     .estrutura {
         flex-direction: column;
     }
-
     .menu-lateral {
         width: 100%;
         min-height: auto;
@@ -26,21 +21,17 @@ button {
         flex-wrap: wrap;
         align-items: center;
     }
-
     .menu-lateral h3 {
         width: 100%;
     }
-
     .conteudo {
         padding: 18px;
     }
-
     .cabecalho {
         flex-direction: column;
         gap: 8px;
         text-align: center;
     }
-
     .caixa-login {
         padding: 25px;
     }

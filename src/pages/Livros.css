@@ -1,11 +1,9 @@
 .pagina-livros h1 {
     color: #174c35;
 }
-
 .pagina-livros p {
     color: #777;
 }
-
 .cabecalho-livros {
     display: flex;
     justify-content: space-between;
@@ -14,11 +12,9 @@
     margin-bottom: 30px;
     flex-wrap: wrap;
 }
-
 .cabecalho-livros a {
     text-decoration: none;
 }
-
 .tabela-container {
     overflow-x: auto;
     background-color: white;
@@ -26,34 +22,28 @@
     padding: 15px;
     box-shadow: 0 3px 12px #00000010;
 }
-
 .tabela-livros {
     width: 100%;
     border-collapse: collapse;
     min-width: 700px;
 }
-
 .tabela-livros th,
 .tabela-livros td {
     padding: 15px;
     text-align: left;
     border-bottom: 1px solid #eee;
 }
-
 .tabela-livros th {
     background-color: #e5f0e9;
     color: #174c35;
 }
-
 .tabela-livros tr:hover {
     background-color: #f8faf9;
 }
-
 .acoes {
     display: flex;
     gap: 6px;
 }
-
 .botao-acao {
     border: none;
     padding: 8px 10px;
@@ -61,19 +51,15 @@
     cursor: pointer;
     color: white;
 }
-
 .detalhes {
     background-color: #2876a8;
 }
-
 .editar {
     background-color: #d69b28;
 }
-
 .excluir {
     background-color: #dc3545;
 }
-
 .erro {
     color: #dc3545 !important;
 }
