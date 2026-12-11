@@ -1,37 +1,201 @@
+
+.tela-login,
+.tela-login * {
+    box-sizing: border-box;
+}
+
 .tela-login {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    background: #f3f7f5;
+    overflow-x: hidden;
+}
+
+/* LADO ESQUERDO */
+
+.tela-login .login-lateral {
+    width: 48%;
+    flex: 0 0 48%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 65px;
+    overflow: hidden;
+    color: white;
+}
+
+.tela-login .login-imagem {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.tela-login .login-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(23, 76, 53, 0.88),
+        rgba(23, 76, 53, 0.58)
+    );
+}
+
+.tela-login .login-conteudo {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 520px;
+}
+
+.tela-login .login-logo {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.tela-login .login-identificacao {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #d5f0df;
+}
+
+.tela-login .login-conteudo h1 {
+    color: white;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.tela-login .login-conteudo p {
+    color: #f0f7f2;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 430px;
+}
+
+.tela-login .login-detalhes {
+    margin-top: 45px;
+    color: #e0f2e5;
+    font-size: 14px;
+}
+
+/* LADO DIREITO */
+
+.tela-login .login-area {
+    width: 52%;
+    flex: 1 1 52%;
+    min-width: 0;
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #174c35, #72a98b);
-    padding: 20px;
+    padding: 55px;
 }
-.caixa-login {
-    background-color: white;
-    padding: 40px;
+
+.tela-login .caixa-login {
+    display: block;
     width: 100%;
-    max-width: 400px;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px #00000025;
+    max-width: 480px;
+    padding: 50px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.07);
 }
-.caixa-login h1 {
+
+.tela-login .icone-login {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e6f2e9;
     color: #174c35;
-    text-align: center;
-    font-size: 26px;
+    border-radius: 17px;
+    font-size: 30px;
+    margin-bottom: 25px;
 }
-.caixa-login > p {
-    text-align: center;
+
+.tela-login .login-etiqueta {
+    color: #39815b;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.tela-login .caixa-login h2 {
+    color: #174c35;
+    font-size: 32px;
+    margin: 18px 0 10px;
+}
+
+.tela-login .caixa-login .login-descricao {
     color: #777;
+    font-size: 15px;
+    line-height: 1.7;
     margin-bottom: 30px;
 }
-.icone-login {
-    font-size: 45px;
-    text-align: center;
-}
-.caixa-login .botao {
+
+.tela-login .caixa-login button {
     width: 100%;
+    margin-top: 18px;
 }
-.mensagem-erro {
+
+.tela-login .mensagem-erro {
     color: #dc3545 !important;
     font-size: 14px;
+    margin: 12px 0;
+}
+
+.tela-login .login-rodape {
+    display: block;
+    text-align: center;
+    color: #9ba9aa;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 750px) {
+    .tela-login {
+        flex-direction: column;
+    }
+
+    .tela-login .login-lateral {
+        width: 100%;
+        flex: none;
+        min-height: 320px;
+        padding: 35px;
+    }
+
+    .tela-login .login-conteudo h1 {
+        font-size: 35px;
+    }
+
+    .tela-login .login-area {
+        width: 100%;
+        flex: none;
+        min-height: auto;
+        padding: 35px 20px;
+    }
+
+    .tela-login .caixa-login {
+        max-width: 480px;
+        padding: 35px 25px;
+    }
 }
