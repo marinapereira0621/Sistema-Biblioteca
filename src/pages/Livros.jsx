@@ -4,7 +4,6 @@ import { supabase } from '../supabase'
 import PaginaLayout from '../component/PaginaLayout'
 import Botao from '../component/Botao'
 import './Livros.css'
-
 function Livros() {
     const [livros, setLivros] = useState([])
     const [carregando, setCarregando] = useState(true)
